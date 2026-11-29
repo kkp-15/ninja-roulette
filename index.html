@@ -235,6 +235,11 @@ html.stream .page-links{display:none}
 .rec-link-row{margin:2px 0 0;width:100%;max-width:560px;text-align:left}
 @media(min-width:861px){.rec-link-row{max-width:none}}
 html.stream .rec-link-row{display:none}
+html.stream .k-aff{display:none!important}   /* 2026-11-29 商品カードは配信モードに出さない */
+/* 2026-11-29 このサイトの kit は d7b7a27（kit.css は直さない）。商品カードだけ kit d50777f と同じ見せ方に: 画像104px・Amazonは橙で先頭 */
+.k-aff-img{width:104px;height:104px}
+@media (max-width:360px){.k-aff-img{width:84px;height:84px}}
+.k-aff .k-aff-btns>a.k-aff-amazon[href]{order:-1;background:#ffa41c!important;border-color:#e88b00;color:#0f1111!important}
 /* 2026-11-11 本文と補足の字を15px以上に（表の中の小さい字はそのまま） */
 body .meta,body .note,body .gacha-link,body .count,body .keys,body .rfx-mode-note,body .col-in label.lab,body .k-vo-how,body .set td label{font-size:15px}
 </style>
@@ -319,6 +324,15 @@ body .meta,body .note,body .gacha-link,body .count,body .keys,body .rfx-mode-not
   <li><b>コラボの縛り・NGワード</b>　言ってしまった回数は <a href="/counter/">配信カウンターで数えて画面に出す</a>。</li>
   <li><b>ゲーム実況の前に</b>　配信してよいか・収益化の条件は <a href="/guideline/">ゲーム会社ごとの公式ガイドライン一覧</a> で確かめる。</li>
 </ul>
+<!-- 2026-11-29 配信の道具（ユーザー承認 1A）。操作する画面だけ: .narrow ごと配信モードで畳む・録画モードは k-rec-stage 以外を出さない・/view/ には置かない -->
+<aside class="k-aff k-rec-hide" data-zone="affiliate_roulette_streamdeck">
+  <p class="k-aff-h"><span class="k-aff-pr">PR</span>配信の道具</p>
+  <div class="k-aff-item">
+    <a class="k-aff-img" href="https://hb.afl.rakuten.co.jp/hgc/11008fdf.72a391c0.11008fe0.307a7b09/_RTLink159751?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F9760092474523%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F9760092474523%2F" target="_blank" rel="nofollow sponsored noopener" data-store="rakuten" data-item="streamdeck"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/r-kojima/cabinet/n0000000490/9760092474523_1.jpg?_ex=200x200" width="104" height="104" loading="lazy" alt="Elgato Stream Deck MK.2（日本語パッケージ）"></a>
+    <div class="k-aff-txt"><b>Elgato Stream Deck MK.2</b><span class="k-aff-desc">「回す」をボタン1つに。配信中の操作を手元のキーにまとめられる。</span>
+      <div class="k-aff-btns"><a class="k-aff-rakuten" href="https://hb.afl.rakuten.co.jp/hgc/11008fdf.72a391c0.11008fe0.307a7b09/_RTLink159751?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F9760092474523%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F9760092474523%2F" target="_blank" rel="nofollow sponsored noopener" data-store="rakuten" data-item="streamdeck">楽天で見る</a><a class="k-aff-amazon" href="https://www.amazon.co.jp/s?k=Elgato+Stream+Deck+MK.2&amp;tag=kkp15-22" target="_blank" rel="nofollow sponsored noopener" data-store="amazon" data-item="streamdeck">Amazonで見る</a></div></div>
+  </div>
+</aside>
 
 <!-- 2026-11-14 説明と更新日は道具の下へ（スマホで最初の画面にルーレットを出す） -->
 <div class="lead-below"><p class="lead">雑談のお題・企画・罰ゲーム・視聴者名を1行に1つ貼って回す。配信に映すなら <a href="#obs">表示ページ</a> をOBSの「ウィンドウキャプチャ」で取り込みます。</p>
