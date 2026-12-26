@@ -497,7 +497,7 @@
     [].slice.call(disc.querySelectorAll('.rfx-num')).forEach(function (b) { b.remove(); });
     if (R.noNums) return;
     W.segs.forEach(function (sg, i) {
-      var mid = (sg.a0 + sg.a1) / 2, t = mid * Math.PI / 180, r = 0.47 * 0.94;
+      var mid = (sg.a0 + sg.a1) / 2, t = mid * Math.PI / 180, r = 0.465;   // 盤の黒いふちの上に出す（内側だと字の1文字目にかぶる・2026-12-26）
       var b = mk('rfx-num' + (isStar(W.items[i].label) ? ' star' : ''), disc, 'b'); b.textContent = i + 1;
       b.style.left = (50 + Math.sin(t) * r * 100) + '%'; b.style.top = (50 - Math.cos(t) * r * 100) + '%';
     });
